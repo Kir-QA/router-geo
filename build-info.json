@@ -1,0 +1,59 @@
+{
+  "geoip": {
+    "source": "https://github.com/Loyalsoldier/geoip/releases/latest/download/geoip.dat",
+    "release": "202612240016",
+    "sha256": "3721fd4a8216c7ca04b2e41f160ea5dd62de17e2e96d62b24851caed270061ad",
+    "bytes": 402478,
+    "entries": {
+      "PRIVATE": 28,
+      "RU": 25537
+    }
+  },
+  "geosite": {
+    "source": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geosite.dat",
+    "release": "202612251057",
+    "sha256": "b9057d56cfcacad25be9ddc74dea115dce174c1a25573b29863523985664fa83",
+    "bytes": 1664076,
+    "entries": {
+      "ANTHROPIC": 21,
+      "APPLE-INTELLIGENCE": 5,
+      "AVITO": 5,
+      "CATEGORY-AI-!CN": 254,
+      "CATEGORY-GAMES": 1107,
+      "CATEGORY-PUBLIC-TRACKER": 269,
+      "CATEGORY-RU": 1197,
+      "DISCORD": 28,
+      "DISNEY": 225,
+      "DOCKER": 6,
+      "DZEN": 4,
+      "FACEBOOK": 397,
+      "GITHUB": 66,
+      "GOOGLE": 1100,
+      "INSTAGRAM": 74,
+      "KINOPOISK": 5,
+      "LINKEDIN": 12,
+      "MAILRU": 301,
+      "MAILRU-GROUP": 301,
+      "META": 557,
+      "NETFLIX": 28,
+      "NOTION": 7,
+      "OPENAI": 30,
+      "OZON": 63,
+      "REDDIT": 13,
+      "RU-BLOCKED": 72946,
+      "RUTUBE": 4,
+      "SBER": 100,
+      "SIGNAL": 8,
+      "SPOTIFY": 28,
+      "TELEGRAM": 21,
+      "TWITCH": 35,
+      "TWITTER": 24,
+      "VIBER": 6,
+      "VK": 52,
+      "WHATSAPP": 11,
+      "WILDBERRIES": 114,
+      "YANDEX": 155,
+      "YOUTUBE": 179
+    }
+  }
+}

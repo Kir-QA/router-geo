@@ -1,0 +1,35 @@
+name: Refresh
+
+on:
+  schedule:
+    - cron: "30 20 * * 0" # Sunday 20:30 UTC, so the files are fresh before the Monday update on the router
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python build_geo.py
+
+      - name: Publish
+        run: |
+          if git diff --quiet -- geoip.dat geosite.dat build-info.json; then
+            echo "upstream unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add geoip.dat geoip.dat.sha256sum geosite.dat geosite.dat.sha256sum build-info.json
+          git commit -m "Refresh geo data from upstream $(date -u +%Y-%m-%d)"
+          git push
