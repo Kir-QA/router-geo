@@ -11,8 +11,8 @@
   },
   "geosite": {
     "source": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geosite.dat",
-    "release": "202612251057",
-    "sha256": "b9057d56cfcacad25be9ddc74dea115dce174c1a25573b29863523985664fa83",
+    "release": "202612271038",
+    "sha256": "8bcd767077fc139110234a2d2d9d84182e4940033e9ede6181d882eb03f63aab",
     "bytes": 1664076,
     "entries": {
       "ANTHROPIC": 21,
